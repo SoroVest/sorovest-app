@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function HomePage() {
   return (
     <div className="space-y-6">
@@ -8,6 +10,20 @@ export default function HomePage() {
         vesting with an optional cliff, and optional revocability for employee-style
         grants.
       </p>
+      <div className="flex gap-4">
+        <Link
+          href="/grantor"
+          className="rounded-md bg-brand-600 px-4 py-2 text-sm font-medium text-white"
+        >
+          Create a schedule
+        </Link>
+        <Link
+          href="/beneficiary"
+          className="rounded-md border border-slate-300 px-4 py-2 text-sm font-medium"
+        >
+          View my grants
+        </Link>
+      </div>
     </div>
   );
 }
