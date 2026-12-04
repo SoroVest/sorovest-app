@@ -64,7 +64,7 @@ export default function GrantorPage() {
       <CreateScheduleForm onCreated={refresh} />
 
       <div>
-        <h2 className="text-lg font-semibold">Schedules you've created</h2>
+        <h2 className="text-lg font-semibold">Schedules you&apos;ve created</h2>
         {loadError && <p className="mt-2 text-sm text-red-600">{loadError}</p>}
         {loading && <p className="mt-2 text-sm text-slate-500">Loading…</p>}
         <div className="mt-3 space-y-3">

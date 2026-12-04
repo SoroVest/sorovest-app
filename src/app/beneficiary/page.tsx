@@ -61,7 +61,7 @@ export default function BeneficiaryPage() {
       <div>
         <h1 className="text-2xl font-bold">Your grants</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Claim whatever has vested at any time — you don't need to wait for a
+          Claim whatever has vested at any time — you don&apos;t need to wait for a
           schedule to finish.
         </p>
       </div>
