@@ -57,9 +57,9 @@ src/
 
 ## Status
 
-Pre-deployment scaffold — no contract is live on any network yet. Once
-`sorovest-contracts` is deployed to testnet, set the real contract ids in
-`.env.local` (see `.env.example`) to use this against a live chain.
+Live on Soroban Testnet. `sorovest-contracts` is deployed and verified
+on-chain — see `.env.example` for the current `vesting-core` and `registry`
+contract ids, which this app reads via `NEXT_PUBLIC_*` environment variables.
 
 ## License
 
